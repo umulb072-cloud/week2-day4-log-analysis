@@ -1,0 +1,4 @@
+Timestamp,IP Address,Protocol,Status,Data Usage
+2026-08-10 09:00,192.168.1.10,TCP,Success,120.0
+2026-08-10 09:05,192.168.1.11,UDP,Success,250.0
+2026-08-10 09:10,192.168.1.12,TCP,Failed,0.0
